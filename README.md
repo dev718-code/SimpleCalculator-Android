@@ -1,8 +1,8 @@
-# 📱 Simple Calculator App
+ 📱 Simple Calculator App
 
 A clean and minimal calculator app built using **Kotlin + Jetpack Compose**.
 
-## 🚀 Features
+ 🚀 Features
 - Basic operations (+, -, ×, ÷)
 - Percentage calculations
 - BODMAS support
@@ -10,13 +10,13 @@ A clean and minimal calculator app built using **Kotlin + Jetpack Compose**.
 - Dark & Light theme
 - Smooth UI animations
 
-## 🛠 Tech Stack
+ 🛠 Tech Stack
 - Kotlin
 - Jetpack Compose
 - Material 3
 
-## 📦 APK
+ 📦 APK
 Download APK from my portfolio website.
 
-## 👨‍💻 Developer
+ 👨‍💻 Developer
 Debasish Marndi
